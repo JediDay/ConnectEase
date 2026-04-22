@@ -33,7 +33,7 @@
 
 ## Download and Install
 
-Download any version of the apk from [SoloSales Application Files]
+Download any version of the apk from [SoloSales Application Files](https://github.com/Munya-Marinda/applications/tree/main/solo-sales/files).
 
 ## Getting Started
 
